@@ -34,7 +34,7 @@ import symbols
 
 HERE = Path(__file__).resolve().parent
 FAMILY = "Chuckmanna"
-VERSION = "1.200"
+VERSION = "1.000"
 STYLES = ("Regular", "Italic", "Bold", "BoldItalic", "Light", "LightItalic")
 # Each weight is a blend of two Shantell Sans weights (lighter, heavier, how far
 # between). Light goes a little past Shantell Sans's own lightest weight.
@@ -780,6 +780,7 @@ def build(style, out):
     font["OS/2"].usWeightClass = 700 if bold else 300 if weight else 400
     font["OS/2"].fsSelection = (font["OS/2"].fsSelection & ~0x61) | (0x20 if bold else 0) | (1 if italic else 0) | (0 if bold or italic else 0x40)
     font["head"].macStyle = (1 if bold else 0) | (2 if italic else 0)
+    font["head"].fontRevision = float(VERSION)
     buildMathTable(font, constants=constants(bar, bold), italicsCorrections=italics, topAccentAttachments=accents,
                    extendedShapes=extended, minConnectorOverlap=join - 10, vertGlyphVariants=vert, horizGlyphVariants=horiz,
                    vertGlyphAssembly=vert_parts, horizGlyphAssembly=horiz_parts)
