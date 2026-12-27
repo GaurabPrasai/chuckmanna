@@ -53,7 +53,7 @@ Roots, brackets and large symbols have taller drawings of their own, so they gro
 
 ## Install
 
-**[Download Chuckmanna.zip](https://github.com/GaurabPrasai/chuckmanna/releases/latest/download/Chuckmanna.zip)** and unzip it. It holds every style in all three formats:
+**[Download Chuckmanna 1.0 (zip)](https://github.com/GaurabPrasai/chuckmanna/archive/refs/tags/v1.0.zip)**, unzip it and open the `fonts` folder. It holds every style in three formats:
 
 | Folder | Use it for |
 | --- | --- |
@@ -69,7 +69,7 @@ Install either the TTF or the OTF files, not both.
 
 ## Use it in LaTeX
 
-Use LuaLaTeX with `unicode-math`, and put the `otf` folder from the download beside your document:
+Use LuaLaTeX with `unicode-math`, and copy `fonts/otf` from the download into the same folder as your document, as `otf`:
 
 ```latex
 \documentclass{article}
