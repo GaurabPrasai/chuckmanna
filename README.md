@@ -141,4 +141,4 @@ Chuckmanna is licensed under the [SIL Open Font License, Version 1.1](OFL.txt). 
 
 ## Pronunciation
 
-Chuckmanna is pronounced **/tʃʌkˈmʌnnə/** (chuck-MUN-na).
+Chuckmanna is pronounced **/tʃʌkˈmʌnnə/** (chuck-MUN-na). Those who butcher it shall be banished to the shadow realm.
